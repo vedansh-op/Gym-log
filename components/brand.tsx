@@ -1,0 +1,1 @@
+export function Brand(){return <div className="flex items-center gap-3"><div className="grid h-10 w-10 place-items-center rounded-xl bg-[#ff5a1f] text-xl font-black">I</div><div><p className="text-lg font-black tracking-tight">IRON LOG</p><p className="text-xs text-zinc-500">TRAIN WITH INTENT</p></div></div>;}
