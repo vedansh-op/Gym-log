@@ -1,0 +1,13 @@
+{
+  "name": "Iron Log",
+  "short_name": "Iron Log",
+  "description": "Your personal strength training log.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0B0B0F",
+  "theme_color": "#0B0B0F",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
